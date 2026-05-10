@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mizan ICT Teacher</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(to right, #141e30, #243b55);
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      color:white;
+    }
+
+    .card{
+      width:400px;
+      background: rgba(255,255,255,0.1);
+      padding:30px;
+      border-radius:20px;
+      text-align:center;
+      backdrop-filter: blur(10px);
+      box-shadow:0 0 20px rgba(0,0,0,0.5);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:scale(1.03);
+    }
+
+    h1{
+      font-size:35px;
+      margin-bottom:10px;
+      color:#00ffd5;
+    }
+
+    h2{
+      margin-bottom:20px;
+      font-weight:normal;
+      color:#ddd;
+    }
+
+    .info{
+      margin:15px 0;
+      font-size:18px;
+    }
+
+    .price{
+      font-size:28px;
+      color:#00ff88;
+      margin:20px 0;
+      font-weight:bold;
+    }
+
+    button{
+      padding:12px 25px;
+      border:none;
+      border-radius:30px;
+      background:#00ffd5;
+      color:black;
+      font-size:16px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      background:white;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Mizan</h1>
+    <h2>ICT Teacher</h2>
+
+    <div class="info">
+      Teaches students professionally in ICT subject.
+    </div>
+
+    <div class="price">
+      Course Fee: $1000
+    </div>
+
+    <div class="info">
+      📍 Address: Small Kalibari
+    </div>
+
+    <br>
+
+    <button>Contact Teacher</button>
+  </div>
+
+</body>
+</html>
